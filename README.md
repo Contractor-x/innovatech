@@ -1,4 +1,4 @@
-# InnovaTech: Comprehensive School Management System
+# InnovaTech: Comprehensive School Management System.
 
 ---
 
